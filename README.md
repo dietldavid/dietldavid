@@ -10,7 +10,7 @@ code faster, and I keep the engineering judgment on my side.
 
 #### Focus
 
-- **AI-assisted development**: agentic coding workflows, LLM tooling, prompt and context design for real codebases
+- **AI-based development**: agentic coding workflows, LLM tooling, prompt and context design for real codebases
 - **Data & machine learning**: Python, Jupyter, data analysis and text classification
 - **Scientific computing**: GPU solvers, numerical simulation, 3D visualization
 - **Product engineering**: shipping small, fast, dependency-free apps people actually use

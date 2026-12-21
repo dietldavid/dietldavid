@@ -1,35 +1,40 @@
-<h1>Hey, I'm David</h1>
+<h2>David Dietl</h2>
 
-<p>
-  I build small tools for myself: apps I actually use every day, games to play with friends,
-  and way too many tweaks to my Linux setup.
-</p>
+**Software Developer** · AI-assisted engineering · Data & simulation · Austria
 
----
-
-### Things I've built
-
-- **[Pgress](https://github.com/dietldavid/Pgress)**: my strength-training tracker for the iPhone. I got tired of my old app, so I wrote my own. It works offline as a PWA, is written in plain JavaScript, has no build step and keeps all data on the phone. It shows PRs, 1RM charts and body weight vs. strength. **[Try it →](https://dietldavid.github.io/Pgress/)**
-- **Snowball fight**: a browser multiplayer game for 2–8 players, with a canvas client and a Node.js + Socket.IO server
-
-### Outside of code
-
-- 🏋️ Gym. It's the reason Pgress exists
-- 🐧 Linux (CachyOS + KDE). My terminal theme is never finished
-
-### Tools I like
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-24263a?style=flat-square&logo=javascript&logoColor=e2c08d" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Node.js-24263a?style=flat-square&logo=nodedotjs&logoColor=9ccfb0" alt="Node.js">
-  <img src="https://img.shields.io/badge/C%23%20%2F%20.NET-24263a?style=flat-square&logo=dotnet&logoColor=b9a3e3" alt="C# / .NET">
-  <img src="https://img.shields.io/badge/Python-24263a?style=flat-square&logo=python&logoColor=e2c08d" alt="Python">
-  <img src="https://img.shields.io/badge/Arduino-24263a?style=flat-square&logo=arduino&logoColor=9ccfb0" alt="Arduino">
-  <img src="https://img.shields.io/badge/Arch%20Linux-24263a?style=flat-square&logo=archlinux&logoColor=8fa8e8" alt="Arch Linux">
-  <img src="https://img.shields.io/badge/zsh-24263a?style=flat-square&logo=zsh&logoColor=8fa8e8" alt="zsh">
-  <img src="https://img.shields.io/badge/Git-24263a?style=flat-square&logo=git&logoColor=e58a92" alt="Git">
-</p>
+I build software end to end, from GPU-accelerated simulation to offline-first web apps.
+My daily workflow is built around AI coding agents: I use LLMs to design, write, test and review
+code faster, and I keep the engineering judgment on my side.
 
 ---
 
-<sub>Austria</sub>
+#### Focus
+
+- **AI-assisted development**: agentic coding workflows, LLM tooling, prompt and context design for real codebases
+- **Data & machine learning**: Python, Jupyter, data analysis and text classification
+- **Scientific computing**: GPU solvers, numerical simulation, 3D visualization
+- **Product engineering**: shipping small, fast, dependency-free apps people actually use
+
+#### Selected work
+
+| Project | What it is | Tech |
+|---|---|---|
+| **AeroFlow** | Desktop app that simulates airflow around imported 3D models using the Lattice Boltzmann method on the GPU. Team project, I'm the main contributor. | Python · Taichi · NumPy · PyVista · PySide6 |
+| **[Pgress](https://github.com/dietldavid/Pgress)** | Offline-first strength-training tracker (PWA) with PR detection, 1RM trend analysis and body-weight correlation. Built with an AI-agent workflow. **[Live →](https://dietldavid.github.io/Pgress/)** | JavaScript · IndexedDB · Service Workers |
+| **Snowball fight** | Real-time browser multiplayer game (2–8 players) with an authoritative server and client-side rendering. | Node.js · Socket.IO · Canvas |
+
+#### Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-1e2030?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Jupyter-1e2030?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
+  <img src="https://img.shields.io/badge/NumPy-1e2030?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/Claude-1e2030?style=flat-square&logo=claude&logoColor=white" alt="Claude">
+  <img src="https://img.shields.io/badge/C%23-1e2030?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/.NET-1e2030?style=flat-square&logo=dotnet&logoColor=white" alt=".NET">
+  <img src="https://img.shields.io/badge/JavaScript-1e2030?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Node.js-1e2030?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/SQL-1e2030?style=flat-square&logo=mariadb&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/Linux-1e2030?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+  <img src="https://img.shields.io/badge/Git-1e2030?style=flat-square&logo=git&logoColor=white" alt="Git">
+</p>

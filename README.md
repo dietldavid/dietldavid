@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="David Dietl – Software Developer, AI-based engineering" width="100%">
+  <img src="assets/banner-space.svg" alt="David Dietl – Software Developer, AI-based engineering" width="100%">
 </p>
 
 I build software end to end, from GPU-accelerated simulation to offline-first web apps.
